@@ -2,7 +2,7 @@
 
 In the semantic wiki, templates are rendered on the server side.
 
-But recent trend is that backend only save data, and templates are functions from data to HTML.
+But recent trend is storing data at the backend and using templates that are functions from data to HTML.
 
 So the basic idea is using JSON data (user-written JSON and draft-js serialized JSON), and render user-written JSON by React, render draft-js serialized JSON by draft-js.
 
